@@ -1,0 +1,22 @@
+# Dependency / build
+/vendor/
+/node_modules/
+
+# Environment & konfigurasi lokal
+.env
+.env.*
+
+# Log & cache
+*.log
+*.cache
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File sementara
+*.tmp
+*.bak
